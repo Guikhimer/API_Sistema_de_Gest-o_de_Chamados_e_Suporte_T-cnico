@@ -1,8 +1,6 @@
 # HelpDesk API — Sistema de Gestão de Chamados e Suporte Técnico
 
-API REST e front-end desacoplado para abertura e atendimento de chamados de
-suporte. O back-end usa Node.js, Express e MySQL; o cliente em `frontend/`
-consome exclusivamente os endpoints JSON da API.
+Sistema de gestão de chamados de suporte com API REST em Node.js, Express e MySQL. A interface em `frontend/` consome a API para abertura e acompanhamento de chamados.
 
 ## Recursos
 
